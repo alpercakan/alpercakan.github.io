@@ -28,11 +28,12 @@ My research interest is in quantum cryptography and related questions in quantum
 - **Decisional Monogamy-of-Entanglement for Coset States and Applications to Unclonable Cryptography with Correlated Challenges**<br>
   [Amit Behera](https://amitbehera2.github.io/), Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/).<br>
   *In Submission* · [arXiv](https://arxiv.org/abs/2608.18841)
+  QIP'27 (Contributed Talk)
 
 - **Public-Key Quantum Fire and Key-Fire From Classical Oracles**<br>
   Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/), [Omri Shmueli](https://www.omrishmueli.com/).<br>
   **CRYPTO'26** · [ePrint](https://eprint.iacr.org/2025/726)<br>
-  QCrypt'25 (talk)
+  QCrypt'25 (Contributed Talk)
 
 - **How to Copy-Protect Malleable-Puncturable Cryptographic Functionalities Under Arbitrary Challenge Distributions: A Unified Solution to Quantum Protection**<br>
   Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/).<br>
@@ -41,17 +42,17 @@ My research interest is in quantum cryptography and related questions in quantum
 - **Multi-Copy Security in Quantum Cryptography and More**<br>
   Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/), [Fuyuki Kitagawa](https://www.rd.ntt/e/organization/researcher/special/s_091.html), [Ryo Nishimaki](https://www.nishimaki.info/), [Takashi Yamakawa](https://sites.google.com/view/takashiyamakawa).<br>
   **CRYPTO'26** · [ePrint](https://eprint.iacr.org/2025/1921)<br>
-  QCrypt'26 (talk)
+  QCrypt'26 (Contributed Talk)
 
 - **Anonymous Public-Key Quantum Money and Universally Verifiable Quantum Voting**<br>
   Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/), [Takashi Yamakawa](https://sites.google.com/view/takashiyamakawa).<br>
   **CRYPTO'26** · [ePrint](https://eprint.iacr.org/2024/1822)<br>
-  QIP'25 (talk) · QCrypt'25 (talk)
+  QIP'25 · QCrypt'25  (Contributed Talks)
 
 - **How to Delete Without a Trace: Certified Deniability in a Quantum World**<br>
   Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/), [Justin Raizes](https://sites.google.com/view/justinraizes).<br>
   **CRYPTO'26** · [ePrint](https://eprint.iacr.org/2024/1832)<br>
-  QIP'25 (talk) · QCrypt'26 (talk)
+  QIP'25 (talk) · QCrypt'26  (Contributed Talks)
 
 - **On the Cryptographic Futility of Non-Collapsing Measurements**<br>
   Alper Cakan, [Dakshita Khurana](https://dakshitakhurana.com/), [Tomoyuki Morimae](https://www2.yukawa.kyoto-u.ac.jp/~tomoyuki.morimae/), [Yuki Shirakawa](https://simons.berkeley.edu/people/yuki-shirakawa), [Kabir Tomer](https://kabirtomer.github.io/), [Takashi Yamakawa](https://sites.google.com/view/takashiyamakawa).<br>
@@ -64,12 +65,12 @@ My research interest is in quantum cryptography and related questions in quantum
 - **Unclonable Cryptography with Unbounded Collusions and Impossibility of Hyperefficient Shadow Tomography**<br>
   Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/).<br>
   **TCC'24** · [ePrint](https://eprint.iacr.org/2023/1841)<br>
-  TQC'25 (talk) · QCrypt'25 (talk)
+  TQC'25 (talk) · QCrypt'25  (Contributed Talks)
 
 - **Unbounded Leakage-Resilience and Intrusion-Detection in a Quantum World**<br>
   Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/), [Chen-Da Liu-Zhang](https://sites.google.com/view/chendaliu), [João Ribeiro](https://sites.google.com/site/joaorib94/).<br>
   **TCC'24** · [ePrint](https://eprint.iacr.org/2023/410)<br>
-  TQC'24 (talk)
+  TQC'24 (Contributed Talk)
 
 - **Computational Quantum Secret Sharing**<br>
   Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/), [Chen-Da Liu-Zhang](https://sites.google.com/view/chendaliu), [João Ribeiro](https://sites.google.com/site/joaorib94/).<br>
