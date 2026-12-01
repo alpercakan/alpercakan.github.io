@@ -27,7 +27,7 @@ My research interest is in quantum cryptography and related questions in quantum
 
 - **Decisional Monogamy-of-Entanglement for Coset States and Applications to Unclonable Cryptography with Correlated Challenges**<br>
   [Amit Behera](https://amitbehera2.github.io/), Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/).<br>
-  *In Submission* · [arXiv](https://arxiv.org/abs/2608.18841)
+  *In Submission* · [arXiv](https://arxiv.org/abs/2608.18841)<br>
   QIP'27 (Contributed Talk)
 
 - **Public-Key Quantum Fire and Key-Fire From Classical Oracles**<br>
