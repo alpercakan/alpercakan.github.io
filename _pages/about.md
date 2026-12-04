@@ -12,6 +12,10 @@ My research interest is in quantum cryptography and related questions in quantum
 
 ## Publications and Preprints <small>(alphabetical author order, as is standard in my area)</small>
 
+- **Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem**<br>
+  Alper Cakan, [Dakshita Khurana](https://dakshitakhurana.com/), [Kabir Tomer](https://kabirtomer.github.io/).<br>
+  [arXiv](https://arxiv.org/abs/2612.06198)<br>
+  
 - **Classical Oracle Separation of QMA from the QCMA Hierarchy and Quantum Cryptography Even When P = QCMA**<br>
   Alper Cakan.<br>
   *In Submission*
@@ -52,7 +56,7 @@ My research interest is in quantum cryptography and related questions in quantum
 - **How to Delete Without a Trace: Certified Deniability in a Quantum World**<br>
   Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/), [Justin Raizes](https://sites.google.com/view/justinraizes).<br>
   **CRYPTO'26** · [ePrint](https://eprint.iacr.org/2024/1832)<br>
-  QIP'25 (talk) · QCrypt'26  (Contributed Talks)
+  QIP'25 · QCrypt'26  (Contributed Talks)
 
 - **On the Cryptographic Futility of Non-Collapsing Measurements**<br>
   Alper Cakan, [Dakshita Khurana](https://dakshitakhurana.com/), [Tomoyuki Morimae](https://www2.yukawa.kyoto-u.ac.jp/~tomoyuki.morimae/), [Yuki Shirakawa](https://simons.berkeley.edu/people/yuki-shirakawa), [Kabir Tomer](https://kabirtomer.github.io/), [Takashi Yamakawa](https://sites.google.com/view/takashiyamakawa).<br>
@@ -65,7 +69,7 @@ My research interest is in quantum cryptography and related questions in quantum
 - **Unclonable Cryptography with Unbounded Collusions and Impossibility of Hyperefficient Shadow Tomography**<br>
   Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/).<br>
   **TCC'24** · [ePrint](https://eprint.iacr.org/2023/1841)<br>
-  TQC'25 (talk) · QCrypt'25  (Contributed Talks)
+  TQC'25 · QCrypt'25  (Contributed Talks)
 
 - **Unbounded Leakage-Resilience and Intrusion-Detection in a Quantum World**<br>
   Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/), [Chen-Da Liu-Zhang](https://sites.google.com/view/chendaliu), [João Ribeiro](https://sites.google.com/site/joaorib94/).<br>
