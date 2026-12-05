@@ -1,75 +1,67 @@
-.publications {
-  h2 {
-    margin-bottom: 0.2rem;
-    padding-bottom: 0;
-    border: 0;
-  }
+.publication-list {
+  padding-left: 1.3rem;
+  color: #4b6072;
+}
 
-  .publication-note {
-    margin: 0;
-    color: #57626b;
-    font-size: 0.87rem;
-  }
+.publication-list li {
+  margin-bottom: 0.8rem;
+}
 
-  h3 {
-    margin: 1rem 0 0;
-    padding-top: 1rem;
-    border-top: 1px solid #dce2e5;
-    color: #202c34;
-    font-family: $serif;
-    font-size: 1.17rem;
-    line-height: 1.28;
-    text-wrap: pretty;
-  }
+.publication-list li,
+.publication-list li p {
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
 
-  h3 + p {
-    margin: 0.25rem 0 0;
-    color: #48545d;
-    font-size: 0.9rem;
-    line-height: 1.45;
+.publication-list li p {
+  margin: 0;
+}
 
-    a {
-      color: inherit;
-      text-decoration-color: #a3adb4;
-      text-underline-offset: 0.15em;
-    }
-  }
+.publication-list strong {
+  color: #222d36;
+  font-size: 1rem;
+  font-weight: 700;
+}
 
-  .publication-meta {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 0.15rem 0.45rem;
-    margin: 0.35rem 0 0;
-    color: #626d75;
-    font-size: 0.85rem;
+.publication-list a {
+  color: inherit;
+  text-decoration-color: #98a7b2;
+  text-underline-offset: 0.13em;
+}
 
-    strong {
-      padding: 0.05em 0.48em;
-      border-radius: 0.2em;
-      background-color: #e6f1ed;
-      color: #245648;
-      font-size: 0.93em;
-      letter-spacing: 0.025em;
-    }
+.publication-list .me {
+  color: #2f4658;
+  font-size: inherit;
+  font-weight: 600;
+}
 
-    a {
-      color: #195e86;
-      font-weight: 600;
-      text-underline-offset: 0.15em;
-    }
-  }
+.publication-list .paper {
+  color: #195e86;
+  text-decoration-color: currentColor;
+}
 
-  .publication-talks {
-    margin: 0.22rem 0 0;
-    color: #565e6d;
-    font-size: 0.84rem;
-    font-style: italic;
-  }
+.publication-list .venue,
+.publication-list .talk {
+  display: inline-block;
+  padding: 0.02em 0.44em;
+  border-radius: 0.22em;
+  font-size: 0.8rem;
+  font-style: normal;
+  font-weight: 600;
+}
 
-  a:hover,
-  a:focus-visible {
-    color: #12496a;
-    text-decoration-color: currentColor;
-  }
+.publication-list .venue {
+  color: #245648;
+  background: #e6f1ed;
+}
+
+.publication-list .talk {
+  color: #624980;
+  background: #f0eaf7;
+}
+
+.publication-list a:hover,
+.publication-list a:focus-visible {
+  color: #12496a;
+  text-decoration-color: currentColor;
 }

@@ -10,155 +10,83 @@ I am a graduating computer science PhD student at Carnegie Mellon University, ad
 
 My research interest is in quantum cryptography and related questions in quantum complexity, and more broadly, theoretical computer science. I am always happy to discuss any of these topics, or talk about my work. Please feel free to contact me at [alpercakan98@gmail.com](mailto:alpercakan98@gmail.com).
 
-<section class="publications" markdown="1">
+## Publications and Preprints <small>(alphabetical author order, as is standard in my area)</small>
 
-## Publications and Preprints
-{: #publications-and-preprints-alphabetical-author-order-as-is-standard-in-my-area}
+- **Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem**<br>
+  **Alper Cakan**{: .me}, [Dakshita Khurana](https://dakshitakhurana.com/), [Kabir Tomer](https://kabirtomer.github.io/).<br>
+  [arXiv](https://arxiv.org/abs/2612.06198){: .paper}
 
-Alphabetical author order, as is standard in my area.
-{: .publication-note}
+- **Classical Oracle Separation of QMA from the QCMA Hierarchy and Quantum Cryptography Even When P = QCMA**<br>
+  **Alper Cakan**{: .me}.<br>
+  *In Submission* · [Manuscript PDF](https://drive.google.com/file/d/1YAG82wPbg2yYRMMndXhNhTv1o3kxrQ_i/view?usp=sharing){: .paper}
 
-### Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem
+- **Separating QMA from QCIP with a Classical Oracle, or, the Power of Quantum Proofs over Classical Interaction for Quantum Verifiers**<br>
+  **Alper Cakan**{: .me}.<br>
+  *In Submission* · [Manuscript PDF](https://drive.google.com/file/d/1G5hqKyy_yJvPqceq8PPsazTZJ-gDFFyn/view?usp=sharing){: .paper}
 
-Alper Cakan, [Dakshita Khurana](https://dakshitakhurana.com/), [Kabir Tomer](https://kabirtomer.github.io/).
+- **Separating ClonableQMA and QCMA Relative to a Classical Oracle**<br>
+  **Alper Cakan**{: .me}, [Kai-Min Chung](https://homepage.iis.sinica.edu.tw/~kmchung/), Wei-Hsiang Hung, Tzu-Yi Yang.<br>
+  *In Submission* · [arXiv](https://arxiv.org/abs/2610.06740){: .paper}
 
-[arXiv](https://arxiv.org/abs/2612.06198)
-{: .publication-meta}
+- **Decisional Monogamy-of-Entanglement for Coset States and Applications to Unclonable Cryptography with Correlated Challenges**<br>
+  [Amit Behera](https://amitbehera2.github.io/), **Alper Cakan**{: .me}, [Vipul Goyal](https://vipulgoyal.org/).<br>
+  *In Submission* · [arXiv](https://arxiv.org/abs/2608.18841){: .paper}<br>
+  *QIP'27*{: .talk} (Contributed Talk)
 
-### Classical Oracle Separation of QMA from the QCMA Hierarchy and Quantum Cryptography Even When P = QCMA
+- **Public-Key Quantum Fire and Key-Fire From Classical Oracles**<br>
+  **Alper Cakan**{: .me}, [Vipul Goyal](https://vipulgoyal.org/), [Omri Shmueli](https://www.omrishmueli.com/).<br>
+  **CRYPTO'26**{: .venue} · [ePrint](https://eprint.iacr.org/2025/726){: .paper}<br>
+  *QCrypt'25*{: .talk} (Contributed Talk)
 
-Alper Cakan.
+- **How to Copy-Protect Malleable-Puncturable Cryptographic Functionalities Under Arbitrary Challenge Distributions: A Unified Solution to Quantum Protection**<br>
+  **Alper Cakan**{: .me}, [Vipul Goyal](https://vipulgoyal.org/).<br>
+  **EUROCRYPT'26**{: .venue} · [ePrint](https://eprint.iacr.org/2025/1357){: .paper}
 
-*In Submission* · [Manuscript PDF](https://drive.google.com/file/d/1YAG82wPbg2yYRMMndXhNhTv1o3kxrQ_i/view?usp=sharing)
-{: .publication-meta}
+- **Multi-Copy Security in Quantum Cryptography and More**<br>
+  **Alper Cakan**{: .me}, [Vipul Goyal](https://vipulgoyal.org/), [Fuyuki Kitagawa](https://www.rd.ntt/e/organization/researcher/special/s_091.html), [Ryo Nishimaki](https://www.nishimaki.info/), [Takashi Yamakawa](https://sites.google.com/view/takashiyamakawa).<br>
+  **CRYPTO'26**{: .venue} · [ePrint](https://eprint.iacr.org/2025/1921){: .paper}<br>
+  *QCrypt'26*{: .talk} (Contributed Talk)
 
-### Separating QMA from QCIP with a Classical Oracle, or, the Power of Quantum Proofs over Classical Interaction for Quantum Verifiers
+- **Anonymous Public-Key Quantum Money and Universally Verifiable Quantum Voting**<br>
+  **Alper Cakan**{: .me}, [Vipul Goyal](https://vipulgoyal.org/), [Takashi Yamakawa](https://sites.google.com/view/takashiyamakawa).<br>
+  **CRYPTO'26**{: .venue} · [ePrint](https://eprint.iacr.org/2024/1822){: .paper}<br>
+  *QIP'25*{: .talk} · *QCrypt'25*{: .talk} (Contributed Talks)
 
-Alper Cakan.
+- **How to Delete Without a Trace: Certified Deniability in a Quantum World**<br>
+  **Alper Cakan**{: .me}, [Vipul Goyal](https://vipulgoyal.org/), [Justin Raizes](https://sites.google.com/view/justinraizes).<br>
+  **CRYPTO'26**{: .venue} · [ePrint](https://eprint.iacr.org/2024/1832){: .paper}<br>
+  *QIP'25*{: .talk} · *QCrypt'26*{: .talk} (Contributed Talks)
 
-*In Submission* · [Manuscript PDF](https://drive.google.com/file/d/1G5hqKyy_yJvPqceq8PPsazTZJ-gDFFyn/view?usp=sharing)
-{: .publication-meta}
+- **On the Cryptographic Futility of Non-Collapsing Measurements**<br>
+  **Alper Cakan**{: .me}, [Dakshita Khurana](https://dakshitakhurana.com/), [Tomoyuki Morimae](https://www2.yukawa.kyoto-u.ac.jp/~tomoyuki.morimae/), [Yuki Shirakawa](https://simons.berkeley.edu/people/yuki-shirakawa), [Kabir Tomer](https://kabirtomer.github.io/), [Takashi Yamakawa](https://sites.google.com/view/takashiyamakawa).<br>
+  **EUROCRYPT'26**{: .venue} · [arXiv](https://arxiv.org/abs/2510.05055){: .paper}
 
-### Separating ClonableQMA and QCMA Relative to a Classical Oracle
+- **Unbounded Leakage-Resilient Encryption and Signatures**<br>
+  **Alper Cakan**{: .me}, [Vipul Goyal](https://vipulgoyal.org/).<br>
+  *Preprint* · [ePrint](https://eprint.iacr.org/2024/1876){: .paper}
 
-Alper Cakan, [Kai-Min Chung](https://homepage.iis.sinica.edu.tw/~kmchung/), Wei-Hsiang Hung, Tzu-Yi Yang.
+- **Unclonable Cryptography with Unbounded Collusions and Impossibility of Hyperefficient Shadow Tomography**<br>
+  **Alper Cakan**{: .me}, [Vipul Goyal](https://vipulgoyal.org/).<br>
+  **TCC'24**{: .venue} · [ePrint](https://eprint.iacr.org/2023/1841){: .paper}<br>
+  *TQC'25*{: .talk} · *QCrypt'25*{: .talk} (Contributed Talks)
 
-*In Submission* · [arXiv](https://arxiv.org/abs/2610.06740)
-{: .publication-meta}
+- **Unbounded Leakage-Resilience and Intrusion-Detection in a Quantum World**<br>
+  **Alper Cakan**{: .me}, [Vipul Goyal](https://vipulgoyal.org/), [Chen-Da Liu-Zhang](https://sites.google.com/view/chendaliu), [João Ribeiro](https://sites.google.com/site/joaorib94/).<br>
+  **TCC'24**{: .venue} · [ePrint](https://eprint.iacr.org/2023/410){: .paper}<br>
+  *TQC'24*{: .talk} (Contributed Talk)
 
-### Decisional Monogamy-of-Entanglement for Coset States and Applications to Unclonable Cryptography with Correlated Challenges
+- **Computational Quantum Secret Sharing**<br>
+  **Alper Cakan**{: .me}, [Vipul Goyal](https://vipulgoyal.org/), [Chen-Da Liu-Zhang](https://sites.google.com/view/chendaliu), [João Ribeiro](https://sites.google.com/site/joaorib94/).<br>
+  **TQC'23 Proceedings**{: .venue} · [ePrint](https://eprint.iacr.org/2023/613){: .paper}
 
-[Amit Behera](https://amitbehera2.github.io/), Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/).
+- **Linear Threshold Secret-Sharing with Binary Reconstruction**<br>
+  [Marshall Ball](https://cs.nyu.edu/~mmb586/), **Alper Cakan**{: .me}, [Tal Malkin](https://www.cs.columbia.edu/~tal/).<br>
+  **ITC'21**{: .venue} · [ECCC](https://eccc.weizmann.ac.il/report/2021/050/){: .paper}
 
-*In Submission* · [arXiv](https://arxiv.org/abs/2608.18841)
-{: .publication-meta}
-
-QIP'27 (Contributed Talk)
-{: .publication-talks}
-
-### Public-Key Quantum Fire and Key-Fire From Classical Oracles
-
-Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/), [Omri Shmueli](https://www.omrishmueli.com/).
-
-**CRYPTO'26** · [ePrint](https://eprint.iacr.org/2025/726)
-{: .publication-meta}
-
-QCrypt'25 (Contributed Talk)
-{: .publication-talks}
-
-### How to Copy-Protect Malleable-Puncturable Cryptographic Functionalities Under Arbitrary Challenge Distributions: A Unified Solution to Quantum Protection
-
-Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/).
-
-**EUROCRYPT'26** · [ePrint](https://eprint.iacr.org/2025/1357)
-{: .publication-meta}
-
-### Multi-Copy Security in Quantum Cryptography and More
-
-Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/), [Fuyuki Kitagawa](https://www.rd.ntt/e/organization/researcher/special/s_091.html), [Ryo Nishimaki](https://www.nishimaki.info/), [Takashi Yamakawa](https://sites.google.com/view/takashiyamakawa).
-
-**CRYPTO'26** · [ePrint](https://eprint.iacr.org/2025/1921)
-{: .publication-meta}
-
-QCrypt'26 (Contributed Talk)
-{: .publication-talks}
-
-### Anonymous Public-Key Quantum Money and Universally Verifiable Quantum Voting
-
-Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/), [Takashi Yamakawa](https://sites.google.com/view/takashiyamakawa).
-
-**CRYPTO'26** · [ePrint](https://eprint.iacr.org/2024/1822)
-{: .publication-meta}
-
-QIP'25 · QCrypt'25 (Contributed Talks)
-{: .publication-talks}
-
-### How to Delete Without a Trace: Certified Deniability in a Quantum World
-
-Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/), [Justin Raizes](https://sites.google.com/view/justinraizes).
-
-**CRYPTO'26** · [ePrint](https://eprint.iacr.org/2024/1832)
-{: .publication-meta}
-
-QIP'25 · QCrypt'26 (Contributed Talks)
-{: .publication-talks}
-
-### On the Cryptographic Futility of Non-Collapsing Measurements
-
-Alper Cakan, [Dakshita Khurana](https://dakshitakhurana.com/), [Tomoyuki Morimae](https://www2.yukawa.kyoto-u.ac.jp/~tomoyuki.morimae/), [Yuki Shirakawa](https://simons.berkeley.edu/people/yuki-shirakawa), [Kabir Tomer](https://kabirtomer.github.io/), [Takashi Yamakawa](https://sites.google.com/view/takashiyamakawa).
-
-**EUROCRYPT'26** · [arXiv](https://arxiv.org/abs/2510.05055)
-{: .publication-meta}
-
-### Unbounded Leakage-Resilient Encryption and Signatures
-
-Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/).
-
-*Preprint* · [ePrint](https://eprint.iacr.org/2024/1876)
-{: .publication-meta}
-
-### Unclonable Cryptography with Unbounded Collusions and Impossibility of Hyperefficient Shadow Tomography
-
-Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/).
-
-**TCC'24** · [ePrint](https://eprint.iacr.org/2023/1841)
-{: .publication-meta}
-
-TQC'25 · QCrypt'25 (Contributed Talks)
-{: .publication-talks}
-
-### Unbounded Leakage-Resilience and Intrusion-Detection in a Quantum World
-
-Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/), [Chen-Da Liu-Zhang](https://sites.google.com/view/chendaliu), [João Ribeiro](https://sites.google.com/site/joaorib94/).
-
-**TCC'24** · [ePrint](https://eprint.iacr.org/2023/410)
-{: .publication-meta}
-
-TQC'24 (Contributed Talk)
-{: .publication-talks}
-
-### Computational Quantum Secret Sharing
-
-Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/), [Chen-Da Liu-Zhang](https://sites.google.com/view/chendaliu), [João Ribeiro](https://sites.google.com/site/joaorib94/).
-
-**TQC'23** · [ePrint](https://eprint.iacr.org/2023/613)
-{: .publication-meta}
-
-### Linear Threshold Secret-Sharing with Binary Reconstruction
-
-[Marshall Ball](https://cs.nyu.edu/~mmb586/), Alper Cakan, [Tal Malkin](https://www.cs.columbia.edu/~tal/).
-
-**ITC'21** · [ECCC](https://eccc.weizmann.ac.il/report/2021/050/)
-{: .publication-meta}
-
-### Importance-Driven Deep Learning System Testing
-
-(Non-alphabetical) [Simos Gerasimou](https://www-users.york.ac.uk/~sg778/), [Hasan Ferit Eniser](https://hfeniser.github.io/), [Alper Sen](https://www.cmpe.boun.edu.tr/~sen/), Alper Cakan.
-
-**ICSE'20** · [arXiv](https://arxiv.org/abs/2002.03433)
-{: .publication-meta}
-
-</section>
+- **Importance-Driven Deep Learning System Testing**<br>
+  (Non-alphabetical) [Simos Gerasimou](https://www-users.york.ac.uk/~sg778/), [Hasan Ferit Eniser](https://hfeniser.github.io/), [Alper Sen](https://www.cmpe.boun.edu.tr/~sen/), **Alper Cakan**{: .me}.<br>
+  **ICSE'20**{: .venue} · [arXiv](https://arxiv.org/abs/2002.03433){: .paper}
+{: .publication-list}
 
 ## Conference Reviews
 
