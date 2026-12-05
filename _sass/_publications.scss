@@ -17,6 +17,10 @@
   margin: 0;
 }
 
+.publication-list li p + p {
+  margin-top: 0.55rem;
+}
+
 .publication-list strong {
   color: #222d36;
   font-size: 1.1rem;
@@ -31,14 +35,16 @@
 
 .publication-list .me {
   color: #493722;
-  background: linear-gradient(transparent 58%, #f5dea3 58%);
+  background: #ffdf80;
+  padding: 0 0.14em;
+  border-radius: 0.12em;
   font-size: inherit;
   font-weight: 600;
   white-space: nowrap;
 }
 
 .publication-list a.paper {
-  color: #98384f;
+  color: #176345;
   font-weight: 600;
   text-decoration: underline;
   text-decoration-thickness: 0.1em;
@@ -47,7 +53,7 @@
 
 .publication-list a.paper:hover,
 .publication-list a.paper:focus-visible {
-  color: #70273a;
+  color: #104c35;
 }
 
 .publication-list .venue,
@@ -61,8 +67,8 @@
 }
 
 .publication-list .venue {
-  color: #245648;
-  background: #e6f1ed;
+  color: #932e37;
+  background: #fae7e8;
 }
 
 .publication-list .talk {
