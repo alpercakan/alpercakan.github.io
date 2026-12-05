@@ -1,14 +1,19 @@
 .publication-list {
-  padding-left: 1.3rem;
+  padding-inline: 1.9rem;
   color: #4b6072;
-  list-style: disc outside;
+  list-style: decimal outside;
 }
 
 .publication-list > li {
   margin-bottom: 1.5rem;
-  padding: 0.75rem 0.85rem;
+  padding: 0 0.85rem 0.65rem;
   border: 1px solid #cbd4da;
   border-radius: 0.35rem;
+}
+
+.publication-list > li::marker {
+  font-size: 1.1rem;
+  font-variant-numeric: tabular-nums;
 }
 
 .publication-list li,
