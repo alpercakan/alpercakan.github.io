@@ -1,10 +1,14 @@
 .publication-list {
   padding-left: 1.3rem;
   color: #4b6072;
+  list-style: disc outside;
 }
 
-.publication-list li {
+.publication-list > li {
   margin-bottom: 1.5rem;
+  padding: 0.75rem 0.85rem;
+  border: 1px solid #cbd4da;
+  border-radius: 0.35rem;
 }
 
 .publication-list li,
@@ -31,16 +35,6 @@
   color: inherit;
   text-decoration-color: #98a7b2;
   text-underline-offset: 0.13em;
-}
-
-.publication-list .me {
-  color: #493722;
-  background: #ffdf80;
-  padding: 0 0.14em;
-  border-radius: 0.12em;
-  font-size: inherit;
-  font-weight: 600;
-  white-space: nowrap;
 }
 
 .publication-list a.paper {
