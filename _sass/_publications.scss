@@ -4,7 +4,7 @@
 }
 
 .publication-list li {
-  margin-bottom: 0.8rem;
+  margin-bottom: 1.5rem;
 }
 
 .publication-list li,
@@ -19,7 +19,7 @@
 
 .publication-list strong {
   color: #222d36;
-  font-size: 1rem;
+  font-size: 1.1rem;
   font-weight: 700;
 }
 
@@ -30,14 +30,24 @@
 }
 
 .publication-list .me {
-  color: #2f4658;
+  color: #493722;
+  background: linear-gradient(transparent 58%, #f5dea3 58%);
   font-size: inherit;
   font-weight: 600;
+  white-space: nowrap;
 }
 
-.publication-list .paper {
-  color: #195e86;
-  text-decoration-color: currentColor;
+.publication-list a.paper {
+  color: #98384f;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 0.1em;
+  text-underline-offset: 0.18em;
+}
+
+.publication-list a.paper:hover,
+.publication-list a.paper:focus-visible {
+  color: #70273a;
 }
 
 .publication-list .venue,
