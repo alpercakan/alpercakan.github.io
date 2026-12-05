@@ -1,0 +1,75 @@
+.publications {
+  h2 {
+    margin-bottom: 0.2rem;
+    padding-bottom: 0;
+    border: 0;
+  }
+
+  .publication-note {
+    margin: 0;
+    color: #57626b;
+    font-size: 0.87rem;
+  }
+
+  h3 {
+    margin: 1rem 0 0;
+    padding-top: 1rem;
+    border-top: 1px solid #dce2e5;
+    color: #202c34;
+    font-family: $serif;
+    font-size: 1.17rem;
+    line-height: 1.28;
+    text-wrap: pretty;
+  }
+
+  h3 + p {
+    margin: 0.25rem 0 0;
+    color: #48545d;
+    font-size: 0.9rem;
+    line-height: 1.45;
+
+    a {
+      color: inherit;
+      text-decoration-color: #a3adb4;
+      text-underline-offset: 0.15em;
+    }
+  }
+
+  .publication-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.15rem 0.45rem;
+    margin: 0.35rem 0 0;
+    color: #626d75;
+    font-size: 0.85rem;
+
+    strong {
+      padding: 0.05em 0.48em;
+      border-radius: 0.2em;
+      background-color: #e6f1ed;
+      color: #245648;
+      font-size: 0.93em;
+      letter-spacing: 0.025em;
+    }
+
+    a {
+      color: #195e86;
+      font-weight: 600;
+      text-underline-offset: 0.15em;
+    }
+  }
+
+  .publication-talks {
+    margin: 0.22rem 0 0;
+    color: #565e6d;
+    font-size: 0.84rem;
+    font-style: italic;
+  }
+
+  a:hover,
+  a:focus-visible {
+    color: #12496a;
+    text-decoration-color: currentColor;
+  }
+}
