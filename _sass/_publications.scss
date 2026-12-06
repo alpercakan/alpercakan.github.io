@@ -80,3 +80,18 @@
   color: #12496a;
   text-decoration-color: currentColor;
 }
+
+.publication-list .venue,
+.publication-list .talk {
+  font-size: 0.95rem;
+  padding: 0.05em 0.48em;
+}
+
+.publication-list .talk {
+  margin-top: 0.15rem;
+}
+
+.publication-list .talk + small {
+  display: inline-block;
+  font-size: 0.75rem;
+}
