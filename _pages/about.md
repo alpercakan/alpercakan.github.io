@@ -6,9 +6,9 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am a graduating computer science PhD student at Carnegie Mellon University, advised by [Vipul Goyal](https://vipulgoyal.org/). I am funded in part by a CyLab Presidential Fellowship.
+I am a graduating computer science PhD student at [Carnegie Mellon University](cs.cmu.edu), advised by [Vipul Goyal](https://vipulgoyal.org/). I am funded in part by a [CyLab Presidential Fellowship](https://www.cylab.cmu.edu/).
 
-My research interest is in quantum cryptography and related questions in quantum complexity, and more broadly, theoretical computer science. I am always happy to discuss any of these topics, or talk about my work. Please feel free to contact me at [alpercakan98@gmail.com](mailto:alpercakan98@gmail.com).
+My research interest is in quantum cryptography and related questions in quantum complexity. I am also interested in theoretical computer science more generally. I am always happy to discuss any of these topics, or talk about my work. Please feel free to contact me at [alpercakan98@gmail.com](mailto:alpercakan98@gmail.com).
 
 ## Publications and Preprints <small>(alphabetical author order, as is standard in my area)</small>
 
