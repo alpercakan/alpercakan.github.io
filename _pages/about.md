@@ -37,7 +37,7 @@ My research interest is in quantum cryptography and related questions in quantum
    Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/).
 
    **EUROCRYPT'26**{: .venue} · [ePrint](https://eprint.iacr.org/2025/1357){: .paper}
-
+{: .publication-list}
 
 ## Other Publications <small>(alphabetical author order, as is standard in my area)</small>
 1. **Separating QMA from QCIP with a Classical Oracle, or, the Power of Quantum Proofs over Classical Interaction for Quantum Verifiers**<br>
@@ -99,6 +99,7 @@ My research interest is in quantum cryptography and related questions in quantum
     [Marshall Ball](https://cs.nyu.edu/~mmb586/), Alper Cakan, [Tal Malkin](https://www.cs.columbia.edu/~tal/).
 
     **ITC'21**{: .venue} · [ECCC](https://eccc.weizmann.ac.il/report/2021/050/){: .paper}
+{: .publication-list}
 
 ## Older Publications
 1. **Importance-Driven Deep Learning System Testing**<br>
