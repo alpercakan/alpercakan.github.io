@@ -17,7 +17,7 @@ My research interest is in **(quantum) cryptography** and related questions in *
 
    f3a7a20e47129d685e871ff73ee6b383c1bd1b11aecc70f7e610b0d372ce6e750af54b895c32b85e8dc2e0b8b9d305d503e3a511e1461af6a376deb89d820198
 
-   *In Submission*
+   *Preliminary draft. Result obtained with ChatGPT 6.3 Astra, also used for drafting the text.*
 
 3. **Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem**<br>
    Alper Cakan, [Dakshita Khurana](https://dakshitakhurana.com/), [Kabir Tomer](https://kabirtomer.github.io/).<br>
