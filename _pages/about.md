@@ -11,31 +11,39 @@ I am a graduating computer science PhD student at [Carnegie Mellon University](h
 My research interest is in **(quantum) cryptography** and related questions in **(quantum) complexity**. I am also interested in **theoretical computer science** more generally. I am always happy to discuss any of these topics, or talk about my work. Please feel free to contact me at [alpercakan98@gmail.com](mailto:alpercakan98@gmail.com).
 
 ## Selected Recent Publications <small>(alphabetical author order, as is standard in my area)</small>
-1. **Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem**<br>
+1. **Non-Interactive Classical Verification of QMA in the Plain Model**<br>
+   Alper Cakan.<br>
+   [Manuscript PDF](https://drive.google.com/file/d/18WbBfb-cL6Tl1UxhN9772z81IWy-tqgE/view?usp=sharing){: .paper}
+
+   f3a7a20e47129d685e871ff73ee6b383c1bd1b11aecc70f7e610b0d372ce6e750af54b895c32b85e8dc2e0b8b9d305d503e3a511e1461af6a376deb89d820198
+
+   *In Submission*
+
+3. **Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem**<br>
    Alper Cakan, [Dakshita Khurana](https://dakshitakhurana.com/), [Kabir Tomer](https://kabirtomer.github.io/).<br>
    [arXiv](https://arxiv.org/abs/2612.06198){: .paper}
 
-2. **Classical Oracle Separation of QMA from the QCMA Hierarchy and Quantum Cryptography Even When P = QCMA**<br>
+4. **Classical Oracle Separation of QMA from the QCMA Hierarchy and Quantum Cryptography Even When P = QCMA**<br>
    Alper Cakan.<br>
    [Manuscript PDF](https://drive.google.com/file/d/1YAG82wPbg2yYRMMndXhNhTv1o3kxrQ_i/view?usp=sharing){: .paper}
 
    *In Submission*
 
-3. **Decisional Monogamy-of-Entanglement for Coset States and Applications to Unclonable Cryptography with Correlated Challenges**<br>
+5. **Decisional Monogamy-of-Entanglement for Coset States and Applications to Unclonable Cryptography with Correlated Challenges**<br>
    [Amit Behera](https://amitbehera2.github.io/), Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/).<br>
    [arXiv](https://arxiv.org/abs/2608.18841){: .paper}
 
    *In Submission*
    <span class="talk-group">*QIP'27*{: .talk} <small>(Contributed Talk)</small></span>
 
-4. **Public-Key Quantum Fire and Key-Fire From Classical Oracles**<br>
+6. **Public-Key Quantum Fire and Key-Fire From Classical Oracles**<br>
    Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/), [Omri Shmueli](https://www.omrishmueli.com/).<br>
    [ePrint](https://eprint.iacr.org/2025/726){: .paper}
 
    **CRYPTO'26**{: .venue}
    <span class="talk-group">*QCrypt'25*{: .talk} <small>(Contributed Talk)</small></span>
 
-5. **How to Copy-Protect Malleable-Puncturable Cryptographic Functionalities Under Arbitrary Challenge Distributions: A Unified Solution to Quantum Protection**<br>
+7. **How to Copy-Protect Malleable-Puncturable Cryptographic Functionalities Under Arbitrary Challenge Distributions: A Unified Solution to Quantum Protection**<br>
    Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/).<br>
    [ePrint](https://eprint.iacr.org/2025/1357){: .paper}
 
