@@ -13,11 +13,11 @@ My research interest is in **(quantum) cryptography** and related questions in *
 ## Selected Recent Publications <small>(alphabetical author order, as is standard in my area)</small>
 1. **Non-Interactive Classical Verification of QMA in the Plain Model**<br>
    Alper Cakan.<br>
-   [Manuscript PDF](https://drive.google.com/file/d/1wNYC8rGe2FOrtVpxISVhwZfJR0Qgd4RD/view?usp=sharing){: .paper}
+   [Manuscript PDF](/files/000-main.pdf){: .paper}
 
-   113c1ecfda69dde81e4b9b1b8f7b2ba2d38ebfc8f2188cfdbfa390a0750522e3093e3a643a74a7ca02db4ea775aa7c642ca9e95fa6805726c071b95225e24169
+   14edc3164b9efb1efd73d611ba3fef6c4494feb223408c3f06392bfe350403b56b9d0193d480191fbdfc73d264b03afca8f241898039b64cf4b558dcf9fb56a6
 
-   *Preliminary draft. Result obtained with ChatGPT 6.3 Astra, also used for drafting the text.*
+   *Preliminary draft. Result obtained with ChatGPT 6.3 Astra. ChatGPT and Claude also used for drafting the text.*
 
 3. **Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem**<br>
    Alper Cakan, [Dakshita Khurana](https://dakshitakhurana.com/), [Kabir Tomer](https://kabirtomer.github.io/).<br>
