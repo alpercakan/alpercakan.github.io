@@ -10,10 +10,10 @@
   news_title: "Non-interactive classical verification of quantum sampling"
   authors: "Alper Cakan."
   link: "Manuscript PDF"
-  url: "https://drive.google.com/file/d/1r52t4tk5JpUufwN4fuY8nRNQWuw6YRLn/view?usp=sharing"
+  url: "/files/quantum-sampling.pdf"
   id: "quantum-sampling"
   hash_type: "SHA-512"
-  file_hash: "df4c6cd84725230b5efa5b69b83626817ade85e106ea16631db86a51b17ef1da90b281d094e1bb534b19bf4a2d297591e3c475954490640aeb7bce749900155b"
+  file_hash: "2ddbf7a31350ca198d401c79b850441cc0c8f588ebd4217877917a2d945b0ce30958cddfa80a89b852cd8dce27265594cc71cfebbcf38b3d0da57b5e470b95fa"
 
 - title: "Non-Interactive Classical Verification of QMA in the Plain Model from Oblivious State Preparation"
   section: ai-assisted
