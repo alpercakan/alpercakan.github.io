@@ -1,0 +1,11 @@
+---
+layout: single
+title: "AI-Assisted Manuscripts"
+permalink: /ai-assisted-manuscripts/
+author_profile: true
+---
+
+<p>Preliminary drafts, not intended for submission as of now. Results obtained with ChatGPT 6.3 Astra. ChatGPT and Claude also used for drafting the text.</p>
+
+{% assign assisted = site.data.papers | where: "section", "ai-assisted" %}
+{% include paper-list.html papers=assisted %}

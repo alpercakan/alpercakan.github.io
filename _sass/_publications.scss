@@ -110,3 +110,128 @@
     padding: 0.5rem 0.65rem 0.6rem;
   }
 }
+
+#selected-publications {
+  margin-top: 1.1em;
+}
+
+.page__content h2[id$="-publications"] small {
+  color: #4b6072;
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+
+.publication-list > li[id] {
+  scroll-margin-top: calc(#{$masthead-height} + 1rem);
+}
+
+.publication-list .paper-hash {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.2rem 0.7rem;
+  margin-top: 0.6rem;
+  padding-top: 0.55rem;
+  border-top: 1px solid #e0e6ea;
+  font-size: 0.75rem;
+  line-height: 1.45;
+}
+
+.publication-list .paper-hash span {
+  font-weight: 600;
+}
+
+.publication-list .paper-hash code {
+  display: block;
+  max-width: 64ch;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.75rem;
+  line-height: inherit;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-all;
+  user-select: all;
+}
+
+@media (max-width: 680px) {
+  .publication-list .paper-hash {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 540px) {
+  .publication-list .paper-hash code {
+    max-width: 32ch;
+  }
+}
+
+.paper-news {
+  margin-top: 1.6rem;
+  padding: 0.7rem 1rem;
+  border: 1px solid #cbd4da;
+  border-radius: 0.35rem;
+  color: #222d36;
+}
+
+.page__content .paper-news h2 {
+  margin: 0;
+  padding: 0 0 0.45rem;
+  font-size: 1.1rem;
+}
+
+.paper-news .news-month {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr;
+  align-items: baseline;
+  gap: 0.35rem;
+  margin-top: 0.5rem;
+}
+
+.paper-news h3 {
+  margin: 0;
+  color: #4b6072;
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+.paper-news ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9rem;
+}
+
+.paper-news li {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.paper-news li + li {
+  margin-top: 0.45rem;
+}
+
+.paper-news li a {
+  color: #176345;
+  font-weight: 500;
+  text-decoration-color: #a9c5ba;
+  text-underline-offset: 0.16em;
+}
+
+.paper-news a:hover,
+.paper-news a:focus-visible {
+  color: #104c35;
+  text-decoration-color: currentColor;
+}
+
+@media (max-width: 540px) {
+  .page__content h2[id$="-publications"] small {
+    display: block;
+    margin-top: 0.25rem;
+    line-height: 1.4;
+  }
+
+  .paper-news .news-month {
+    grid-template-columns: 1fr;
+    gap: 0.4rem;
+  }
+}

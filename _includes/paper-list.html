@@ -1,0 +1,30 @@
+<ol class="publication-list">
+  {% for paper in include.papers %}
+    <li{% if paper.id %} id="{{ paper.id | escape }}"{% endif %}>
+      <p>
+        <strong>{{ paper.title | escape }}</strong><br>
+        {{ paper.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}<br>
+        <a class="paper" href="{{ paper.url | relative_url | escape }}">{{ paper.link | escape }}</a>
+        {% if paper.hexagon %} · <a class="paper" href="{{ paper.hexagon | escape }}">Hexagon</a>{% endif %}
+      </p>
+      {% if paper.status or paper.venue or paper.talk %}
+        <p>
+          {% if paper.status %}<em>{{ paper.status | escape }}</em>{% endif %}
+          {% if paper.venue %}<span class="venue">{{ paper.venue | escape }}</span>{% endif %}
+          {% if paper.talk %}
+            <span class="talk-group">
+              <span class="talk">{{ paper.talk | escape }}</span>
+              <small>({{ paper.talk_type | escape }})</small>
+            </span>
+          {% endif %}
+        </p>
+      {% endif %}
+      {% if paper.file_hash %}
+        <div class="paper-hash">
+          <span>{{ paper.hash_type | escape }}</span>
+          <code>{{ paper.file_hash | escape }}</code>
+        </div>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ol>

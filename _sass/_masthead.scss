@@ -56,3 +56,26 @@
     font-weight: 700;
   }
 }
+
+/* Reserve space for the menu button when links move into the dropdown. */
+.greedy-nav .visible-links {
+  width: max-content;
+}
+
+.greedy-nav .visible-links a {
+  transition-property: color;
+}
+
+.greedy-nav button:not(.hidden) + .visible-links li:last-child {
+  padding-right: 3.5rem;
+}
+
+@media (max-width: 700px) {
+  .greedy-nav .visible-links .masthead__menu-item--lg {
+    padding-right: 0;
+  }
+
+  .greedy-nav .visible-links a {
+    margin-inline: 0.6rem;
+  }
+}
