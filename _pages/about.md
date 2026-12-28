@@ -19,7 +19,7 @@ My research interest is in **(quantum) cryptography** and related questions in *
       <ul>
         {%- for paper in items -%}
           <li>
-            <a href="{{ paper.url | relative_url | escape }}" title="{{ paper.title | escape }}">{{ paper.news_title | default: paper.title | escape }}</a>{% if paper.hexagon %} ·&nbsp;<a href="{{ paper.hexagon | escape }}">Hexagon</a>{% endif %}
+            <a href="{{ paper.url | relative_url | escape }}" title="{{ paper.title | escape }}">{{ paper.news_title | default: paper.title | escape }}</a>{% if paper.hexagon %} ·&nbsp;{% endif %}
           </li>
         {%- endfor -%}
       </ul>
