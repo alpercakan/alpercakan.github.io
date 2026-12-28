@@ -11,6 +11,13 @@ I am a graduating computer science PhD student at [Carnegie Mellon University](h
 My research interest is in **(quantum) cryptography** and related questions in **(quantum) complexity**. I am also interested in **theoretical computer science** more generally. I am always happy to discuss any of these topics, or talk about my work. Please feel free to contact me at [alpercakan98@gmail.com](mailto:alpercakan98@gmail.com).
 
 ## Selected Recent Publications <small>(alphabetical author order, as is standard in my area)</small>
+
+1. **Non-Interactive Classical Verification of Quantum Sampling with Negligible Statistical Error**<br>
+   Alper Cakan.<br>
+   [Manuscript PDF](https://drive.google.com/file/d/1r52t4tk5JpUufwN4fuY8nRNQWuw6YRLn/view?usp=sharing){: .paper}
+
+   df4c6cd84725230b5efa5b69b83626817ade85e106ea16631db86a51b17ef1da90b281d094e1bb534b19bf4a2d297591e3c475954490640aeb7bce749900155b
+
 1. **Non-Interactive Classical Verification of QMA in the Plain Model**<br>
    Alper Cakan.<br>
    [Manuscript PDF](/files/000-main.pdf){: .paper}
