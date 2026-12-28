@@ -1,11 +1,12 @@
 # Entries appear in the order below. Author links use Markdown.
 # Use selected, other or older for Publications, or ai-assisted for AI-Assisted Manuscripts.
+# Set significant_ai_assistance: true to add ◆ before a publication title.
 # For a manuscript with a file_hash, specify the hash_type alongside it.
-# To list a paper in News, add its month (news_month) and an optional short news_title.
+# To list a paper in News, set news_month (e.g., "Dec'26") and an optional news_title.
 
 - title: "Non-Interactive Classical Verification of Quantum Sampling with Negligible Statistical Error"
   section: ai-assisted
-  news_month: "December"
+  news_month: "Dec'26"
   news_title: "Non-interactive classical verification of quantum sampling"
   authors: "Alper Cakan."
   link: "Manuscript PDF"
@@ -16,7 +17,7 @@
 
 - title: "Non-Interactive Classical Verification of QMA in the Plain Model"
   section: ai-assisted
-  news_month: "December"
+  news_month: "Dec'26"
   news_title: "Non-interactive classical verification of QMA in the plain model"
   authors: "Alper Cakan."
   link: "Manuscript PDF"
@@ -28,7 +29,8 @@
 
 - title: "Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem"
   section: selected
-  news_month: "December"
+  significant_ai_assistance: true
+  news_month: "Dec'26"
   news_title: "Impossibility of PKE from quantum random oracles"
   authors: "Alper Cakan, [Dakshita Khurana](https://dakshitakhurana.com/), [Kabir Tomer](https://kabirtomer.github.io/)."
   link: "arXiv"
@@ -43,6 +45,7 @@
 
 - title: "Decisional Monogamy-of-Entanglement for Coset States and Applications to Unclonable Cryptography with Correlated Challenges"
   section: selected
+  significant_ai_assistance: true
   authors: "[Amit Behera](https://amitbehera2.github.io/), Alper Cakan, [Vipul Goyal](https://vipulgoyal.org/)."
   link: "arXiv"
   url: "https://arxiv.org/abs/2608.18841"

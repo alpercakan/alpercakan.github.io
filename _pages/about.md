@@ -11,18 +11,14 @@ My research interest is in **(quantum) cryptography** and related questions in *
 
 <section class="paper-news" aria-labelledby="news">
   <h2 id="news">News</h2>
-  {%- assign months = site.data.papers | map: "news_month" | compact | uniq -%}
-  {%- for month in months -%}
-    {%- assign items = site.data.papers | where: "news_month", month -%}
-    <div class="news-month">
-      <h3>{{ month | escape }}</h3>
-      <ul>
-        {%- for paper in items -%}
-          <li>
-            <a href="{{ paper.url | relative_url | escape }}" title="{{ paper.title | escape }}">{{ paper.news_title | default: paper.title | escape }}</a>{% if paper.hexagon %} ·&nbsp;{% endif %}
-          </li>
-        {%- endfor -%}
-      </ul>
-    </div>
-  {%- endfor -%}
+  <ul>
+    {%- for paper in site.data.papers %}
+      {%- if paper.news_month %}
+        <li>
+          <strong>{{ paper.news_month | escape }}:</strong>
+          <a href="{{ paper.url | relative_url | escape }}" title="{{ paper.title | escape }}">{{ paper.news_title | default: paper.title | escape }}</a>
+        </li>
+      {%- endif %}
+    {%- endfor %}
+  </ul>
 </section>
