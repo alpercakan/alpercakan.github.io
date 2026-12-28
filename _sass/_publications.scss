@@ -16,6 +16,11 @@
   }
 }
 
+.ai-marker {
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
 .publication-list {
   padding-inline: 1.9rem;
   color: #4b6072;
@@ -191,7 +196,8 @@
 
 .paper-news ul {
   margin: 0.5rem 0 0;
-  padding-inline-start: 1.25rem;
+  padding: 0;
+  list-style: none;
   font-size: 0.9rem;
 }
 
