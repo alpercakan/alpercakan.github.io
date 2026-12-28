@@ -15,7 +15,7 @@
   hash_type: "SHA-512"
   file_hash: "df4c6cd84725230b5efa5b69b83626817ade85e106ea16631db86a51b17ef1da90b281d094e1bb534b19bf4a2d297591e3c475954490640aeb7bce749900155b"
 
-- title: "Non-Interactive Classical Verification of QMA in the Plain Model"
+- title: "Non-Interactive Classical Verification of QMA in the Plain Model from Oblivious State Preparation"
   section: ai-assisted
   news_month: "Dec'26"
   news_title: "Non-interactive classical verification of QMA in the plain model"
