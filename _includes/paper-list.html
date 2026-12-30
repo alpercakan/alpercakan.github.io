@@ -21,7 +21,7 @@
       {% endif %}
       {% if paper.file_hash %}
         <div class="paper-hash">
-          <span>{{ paper.hash_type | escape }}</span>
+          <span>File Hash ({{ paper.hash_type | escape }})</span>
           <code>{{ paper.file_hash | escape }}</code>
         </div>
       {% endif %}
