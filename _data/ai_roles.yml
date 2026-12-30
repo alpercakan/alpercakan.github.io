@@ -1,0 +1,14 @@
+- id: central
+  symbol: "◆"
+  name: "Filled diamond"
+  description: "AI contributed significantly to most or all of the paper’s central techniques or theorems."
+
+- id: proof
+  symbol: "◇"
+  name: "Open diamond"
+  description: "AI played a significant role in proving an important lemma or theorem."
+
+- id: conceptual
+  symbol: "✦"
+  name: "Four-pointed star"
+  description: "AI helped identify applications, develop key concepts, or both."

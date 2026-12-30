@@ -2,7 +2,12 @@
   {% for paper in include.papers %}
     <li{% if paper.id %} id="{{ paper.id | escape }}"{% endif %}>
       <p>
-        {% if paper.significant_ai_assistance %}<span class="ai-marker" role="img" aria-label="Significant AI assistance">◆</span>&nbsp;{% endif %}<strong>{{ paper.title | escape }}</strong><br>
+        {% for role in site.data.ai_roles -%}
+          {% if paper.ai_roles contains role.id -%}
+            <span class="ai-marker" role="img" aria-label="{{ role.description | escape }}" title="{{ role.description | escape }}">{{ role.symbol | escape }}</span>&nbsp;
+          {%- endif -%}
+        {%- endfor -%}
+        <strong>{{ paper.title | escape }}</strong><br>
         {{ paper.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}<br>
         <a class="paper" href="{{ paper.url | relative_url | escape }}">{{ paper.link | escape }}</a>
         {% if paper.hexagon %} · <a class="paper" href="{{ paper.hexagon | escape }}">Hexagon</a>{% endif %}
