@@ -16,7 +16,8 @@ author_profile: true
 {% assign assisted = site.data.papers | where: "section", "ai-assisted" %}
 {% include paper-list.html papers=assisted %}
 
-<section class="paper-news" aria-labelledby="upcoming-works">
-  <h2 id="upcoming-works">Upcoming Works</h2>
-  <div style="min-height: 3rem;"></div>
-</section>
+<h2 class="publication-heading" id="upcoming-works">Upcoming Works</h2>
+{% assign upcoming = site.data.papers | where: "section", "upcoming" %}
+{% if upcoming.size > 0 %}
+  {% include paper-list.html papers=upcoming %}
+{% endif %}
