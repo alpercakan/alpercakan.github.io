@@ -179,6 +179,13 @@
   line-height: 1.45;
 }
 
+.publication-list .paper-hash:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+  row-gap: 0.65rem;
+}
+
 .publication-list .paper-hash span {
   font-weight: 600;
 }
