@@ -5,18 +5,21 @@ permalink: /ai-assisted-manuscripts/
 author_profile: true
 ---
 
-<p>These are work-in-progress preliminary drafts, and I do not intend to submit them for publication in their current form. The results were obtained with ChatGPT 6.3 Astra. ChatGPT and Claude were also used for drafting the text.</p>
+<p>These are preliminary drafts, and in their current form I will not submit them to any venue. The results were obtained with ChatGPT 6.3 Astra. ChatGPT and Claude were also used for drafting the text.</p>
 
-<p>While these results were not obtained with a one-shot prompt, ChatGPT 6.3 Astra still played the most crucial role.</p>
+<p>While these results were not obtained with a single prompt, ChatGPT 6.3 Astra still played the most important role.</p>
 
-<p>At this point, I think the more valuable contribution is the exposition rather than the results themselves. Thus, I would normally have waited until these manuscripts were in better shape before publishing them. In some cases, however, other researchers obtain and publish similar results while I am still working on improving the exposition.</p>
+<p>At this point, I think the more valuable contribution is the exposition rather than obtaining the results. In the interest of scientific value, I would normally prefer to wait until these manuscripts are in better shape before posting them (even on Hexagon). In some cases, however, AI companies or other researchers post similar results online while I am still working on improving the exposition.</p>
 
-<p>To balance these considerations, I will try using this page as a timestamping tool while I continue to work on the exposition.</p>
+<p>To balance these considerations, I will experiment with using this page as a timestamping tool while I continue to work on the exposition.</p>
 
+<p>My plan is to not post these until they are ready; unless someone posts a similar result, in which case I will also post my manuscript on Hexagon.</p>
+
+<h2 class="publication-heading" id="already-posted">Already Posted</h2>
 {% assign assisted = site.data.papers | where: "section", "ai-assisted" %}
 {% include paper-list.html papers=assisted %}
 
-<h2 class="publication-heading" id="upcoming-works">Upcoming Works</h2>
+<h2 class="publication-heading" id="upcoming-manuscripts">Upcoming Manuscripts</h2>
 {% assign upcoming = site.data.papers | where: "section", "upcoming" %}
 {% if upcoming.size > 0 %}
   {% include paper-list.html papers=upcoming %}
