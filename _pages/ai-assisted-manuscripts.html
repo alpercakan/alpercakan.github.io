@@ -23,6 +23,7 @@ author_profile: true
 
 <h2 class="publication-heading" id="upcoming-manuscripts">Upcoming Manuscripts</h2>
 {% assign upcoming = site.data.papers | where: "section", "upcoming" %}
+{% assign upcoming = upcoming | concat: site.data.manuscript_hashes %}
 {% if upcoming.size > 0 %}
   {% include paper-list.html papers=upcoming %}
 {% endif %}
