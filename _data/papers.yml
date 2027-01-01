@@ -65,6 +65,22 @@
   id: "ms-64f7a27f01ac"
   opentimestamps: "64f7a27f01ac"
 
+- section: upcoming
+  hash_type: "SHA-512"
+  title_hash: "f3bd072bcdceff82a0e8a64b03b14ce6b7d306d6ec27886f0389f84ce8824e7b4f109b7513d540665742344710bb7eacffa3737ff1dba818fa2976175c3c8ce5"
+  abstract_hash: "de81d31206243a597208ac796dca4226b234f6be564a7201432bd9ec01dcb06da21531b48c690b6fc836bc1fe9b89fa5b1f4d399586c44be195156c3ae225aaf"
+  file_hash: "28ab7b05640f8c27695db546fa56fe511c1049717865bf685af540968d10ff62319cd98cff01cedef418530db3e55042537346ae534e119616f15721362aef5f"
+  id: "ms-28ab7b05640f"
+  opentimestamps: "28ab7b05640f"
+
+- section: upcoming
+  hash_type: "SHA-512"
+  title_hash: "3e711d92a7102d46058417ab274773f605e711b18f1b8cedb06bcd47b02b9ed7a0ae34c59bd7005b98d663482271fcf94e85e5e73661b324ac4fd6a99233c74e"
+  abstract_hash: "bf47d63529f239b9655e044d95374f8f98c8b7b3e55d90c2588880a67ce00ecf02149e17dd889719b8224fc4927a087345804cd6d82f663d9340fc20a1bf6466"
+  file_hash: "c26bb29132df9b8ffe413cd04f7280c3f3f8557ddab7e272a7e8f0a7a6ce836bfd84b4cf3ac854f7d0bc464c0c04c39e15d3249dc93f20d5e85ca08fbb634ac6"
+  id: "ms-c26bb29132df"
+  opentimestamps: "c26bb29132df"
+
 - title: "Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem"
   section: selected
   id: "pke-qro"
