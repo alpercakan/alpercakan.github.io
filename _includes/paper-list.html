@@ -9,7 +9,7 @@
             {%- endif -%}
           {%- endfor -%}
           <strong>{{ paper.title | escape }}</strong><br>
-          {{ paper.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}<br>
+          {% if paper.non_alphabetical %}(Non-alphabetical) {% endif %}{{ paper.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}<br>
           <a class="paper" href="{{ paper.url | relative_url | escape }}">{{ paper.link | escape }}</a>
           {% if paper.hexagon %} · <a class="paper" href="{{ paper.hexagon | escape }}">Hexagon</a>{% endif %}
         </p>
