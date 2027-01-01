@@ -1,12 +1,18 @@
 <div class="paper-hash"{% if include.number %} role="group" aria-label="Manuscript {{ include.number }}"{% endif %}>
-  {% if include.hashes.title_hash %}
-    <span>Title Hash ({{ include.hash_type | escape }})</span>
-    <code>{{ include.hashes.title_hash | escape }}</code>
-  {% endif %}
-  {% if include.hashes.abstract_hash %}
-    <span>Abstract Hash ({{ include.hash_type | escape }})</span>
-    <code>{{ include.hashes.abstract_hash | escape }}</code>
-  {% endif %}
-  <span>File Hash ({{ include.hash_type | escape }})</span>
-  <code>{{ include.hashes.file_hash | escape }}</code>
+  {% assign hash_kinds = "title,abstract,file" | split: "," %}
+  {% for kind in hash_kinds %}
+    {% assign key = kind | append: "_hash" %}
+    {% if include.hashes[key] %}
+      {% capture label %}{{ kind | capitalize }} Hash ({{ include.hash_type | escape }}){% endcapture %}
+      <span>
+        {% if include.hashes.opentimestamps %}
+          {% assign receipt = '/files/opentimestamps/' | append: include.hashes.opentimestamps | append: '/' | append: kind | append: '-hash.txt.ots' %}
+          <a href="{{ receipt | relative_url | escape }}" title="OpenTimestamps receipt for the {{ kind }} hash (.ots)">{{ label }}</a>
+        {% else %}
+          {{ label }}
+        {% endif %}
+      </span>
+      <code>{{ include.hashes[key] | escape }}</code>
+    {% endif %}
+  {% endfor %}
 </div>
