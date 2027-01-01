@@ -5,30 +5,34 @@ permalink: /publications/
 author_profile: true
 ---
 
-<h2 class="publication-heading" id="legend">Legend</h2>
+<aside class="publication-legend" aria-labelledby="legend">
+  <h2 class="publication-heading" id="legend">Legend</h2>
 
-<h3 class="legend-subheading">Author Order</h3>
-<p>Unless otherwise stated, authors are listed in alphabetical order, as is standard in my area.</p>
+  <h3 class="legend-subheading">Author Order</h3>
+  <p>Unless otherwise stated, authors are listed in alphabetical order, as is standard in my area.</p>
 
-<h3 class="legend-subheading" id="ai-contributions">AI Contributions</h3>
-<ul class="ai-legend" aria-labelledby="ai-contributions" role="list">
-  {% for role in site.data.ai_roles %}
-    <li>
-      <span class="ai-marker" role="img" aria-label="{{ role.name | escape }}">{{ role.symbol | escape }}</span>
-      <span>{{ role.description | escape }}</span>
-    </li>
-  {% endfor %}
-</ul>
-<p class="ai-details">See the individual papers for details on AI’s role.</p>
+  <h3 class="legend-subheading" id="ai-contributions">AI Contributions</h3>
+  <ul class="ai-legend" aria-labelledby="ai-contributions" role="list">
+    {% for role in site.data.ai_roles %}
+      <li>
+        <span class="ai-marker" role="img" aria-label="{{ role.name | escape }}">{{ role.symbol | escape }}</span>
+        <span>{{ role.description | escape }}</span>
+      </li>
+    {% endfor %}
+  </ul>
+  <p class="ai-details">See the individual papers for details on AI’s role.</p>
+</aside>
 
-<h2 class="publication-heading" id="selected-publications">Selected Recent Publications</h2>
-{% assign selected = site.data.papers | where: "section", "selected" %}
-{% include paper-list.html papers=selected %}
+<div class="publication-sections">
+  <h2 class="publication-heading" id="selected-publications">Selected Recent Publications</h2>
+  {% assign selected = site.data.papers | where: "section", "selected" %}
+  {% include paper-list.html papers=selected %}
 
-<h2 class="publication-heading" id="other-publications">Other Publications</h2>
-{% assign other = site.data.papers | where: "section", "other" %}
-{% include paper-list.html papers=other %}
+  <h2 class="publication-heading" id="other-publications">Other Publications</h2>
+  {% assign other = site.data.papers | where: "section", "other" %}
+  {% include paper-list.html papers=other %}
 
-<h2 class="publication-heading" id="older-publications">Older Publications</h2>
-{% assign older = site.data.papers | where: "section", "older" %}
-{% include paper-list.html papers=older %}
+  <h2 class="publication-heading" id="older-publications">Older Publications</h2>
+  {% assign older = site.data.papers | where: "section", "older" %}
+  {% include paper-list.html papers=older %}
+</div>
