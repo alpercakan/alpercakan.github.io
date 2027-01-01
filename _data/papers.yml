@@ -217,4 +217,5 @@
   authors: "[Simos Gerasimou](https://www-users.york.ac.uk/~sg778/), [Hasan Ferit Eniser](https://hfeniser.github.io/), [Alper Sen](https://www.cmpe.boun.edu.tr/~sen/), Alper Cakan."
   link: "arXiv"
   url: "https://arxiv.org/abs/2002.03433"
+  non_alphabetical: true
   venue: "ICSE’20"
