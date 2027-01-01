@@ -6,8 +6,12 @@ author_profile: true
 ---
 
 <h2 class="publication-heading" id="legend">Legend</h2>
-<p class="author-order">Unless otherwise stated, authors are listed in alphabetical order, as is standard in my area.</p>
-<ul class="ai-legend" aria-label="AI contributions" role="list">
+
+<h3 class="legend-subheading">Author Order</h3>
+<p>Unless otherwise stated, authors are listed in alphabetical order, as is standard in my area.</p>
+
+<h3 class="legend-subheading" id="ai-contributions">AI Contributions</h3>
+<ul class="ai-legend" aria-labelledby="ai-contributions" role="list">
   {% for role in site.data.ai_roles %}
     <li>
       <span class="ai-marker" role="img" aria-label="{{ role.name | escape }}">{{ role.symbol | escape }}</span>
