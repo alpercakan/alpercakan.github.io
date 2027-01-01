@@ -6,6 +6,7 @@ author_profile: true
 ---
 
 <h2 class="publication-heading" id="legend">Legend</h2>
+<p class="author-order">Unless otherwise stated, authors are listed in alphabetical order, as is standard in my area.</p>
 <ul class="ai-legend" aria-label="AI contributions" role="list">
   {% for role in site.data.ai_roles %}
     <li>
@@ -16,11 +17,11 @@ author_profile: true
 </ul>
 <p class="ai-details">See the individual papers for details on AI’s role.</p>
 
-<h2 class="publication-heading" id="selected-publications">Selected Recent Publications <small>(alphabetical author order, as is standard in my area)</small></h2>
+<h2 class="publication-heading" id="selected-publications">Selected Recent Publications</h2>
 {% assign selected = site.data.papers | where: "section", "selected" %}
 {% include paper-list.html papers=selected %}
 
-<h2 class="publication-heading" id="other-publications">Other Publications <small>(alphabetical author order, as is standard in my area)</small></h2>
+<h2 class="publication-heading" id="other-publications">Other Publications</h2>
 {% assign other = site.data.papers | where: "section", "other" %}
 {% include paper-list.html papers=other %}
 

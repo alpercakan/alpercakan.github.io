@@ -16,9 +16,14 @@ You can find [my publications here]({{ '/publications/' | relative_url }}).
   <ul>
     {%- for paper in site.data.papers %}
       {%- if paper.news_month %}
+        {%- if paper.section == "ai-assisted" or paper.section == "upcoming" %}
+          {%- assign paper_page = "/ai-assisted-manuscripts/" %}
+        {%- else %}
+          {%- assign paper_page = "/publications/" %}
+        {%- endif %}
         <li>
           <strong>{{ paper.news_month | escape }}:</strong>
-          <a href="{{ paper.url | relative_url | escape }}" title="{{ paper.title | escape }}">{{ paper.news_title | default: paper.title | escape }}</a>
+          <a href="{{ paper_page | relative_url | escape }}#{{ paper.id | escape }}" title="{{ paper.title | escape }}">{{ paper.news_title | default: paper.title | escape }}</a>
         </li>
       {%- endif %}
     {%- endfor %}

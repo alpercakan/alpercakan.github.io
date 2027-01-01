@@ -3,7 +3,8 @@
 # Use ai_roles: [central] for ◆ or [proof] for ◇. Add conceptual (✦) alone
 # or alongside either technical role, e.g., ai_roles: [proof, conceptual].
 # For a manuscript with a file_hash, specify the hash_type alongside it.
-# To list a paper in News, set news_month (e.g., "Dec'26") and an optional news_title.
+# For Recent Results, set news_month (e.g., "Dec'26") and a unique id for the paper box.
+# Optionally set news_title for a shorter link on the homepage.
 
 - title: "Non-Interactive Classical Verification of Quantum Sampling with Negligible Statistical Error"
   section: ai-assisted
@@ -36,6 +37,7 @@
 
 - title: "Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem"
   section: selected
+  id: "pke-qro"
   ai_roles: [central]
   news_month: "Dec'26"
   news_title: "Impossibility of PKE from quantum random oracles"

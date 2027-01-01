@@ -2,18 +2,8 @@
   margin-top: 1.1em;
 }
 
-.publication-heading small {
-  color: #4b6072;
-  font-size: 0.8rem;
-  font-weight: 400;
-}
-
-@media (max-width: 540px) {
-  .publication-heading small {
-    display: block;
-    margin-top: 0.25rem;
-    line-height: 1.4;
-  }
+.page__content .author-order {
+  margin-bottom: 0.75rem;
 }
 
 .ai-legend {
@@ -22,6 +12,7 @@
   padding: 0;
 }
 
+.page__content .author-order,
 .ai-legend li,
 .ai-details {
   font-size: 0.9rem;
@@ -162,9 +153,13 @@
   }
 }
 
-/* Direct links to manuscripts */
+/* Direct links to paper boxes */
 .publication-list > li[id] {
   scroll-margin-top: calc(#{$masthead-height} + 1rem);
+}
+
+.publication-list > li:target {
+  border-color: #176345;
 }
 
 .publication-list .paper-hash {
