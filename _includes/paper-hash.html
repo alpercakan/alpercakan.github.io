@@ -1,0 +1,12 @@
+<div class="paper-hash"{% if include.number %} role="group" aria-label="Manuscript {{ include.number }}"{% endif %}>
+  {% if include.hashes.title_hash %}
+    <span>Title Hash ({{ include.hash_type | escape }})</span>
+    <code>{{ include.hashes.title_hash | escape }}</code>
+  {% endif %}
+  {% if include.hashes.abstract_hash %}
+    <span>Abstract Hash ({{ include.hash_type | escape }})</span>
+    <code>{{ include.hashes.abstract_hash | escape }}</code>
+  {% endif %}
+  <span>File Hash ({{ include.hash_type | escape }})</span>
+  <code>{{ include.hashes.file_hash | escape }}</code>
+</div>

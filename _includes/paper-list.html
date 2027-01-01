@@ -27,19 +27,11 @@
         </p>
       {% endif %}
       {% if paper.file_hash %}
-        <div class="paper-hash">
-          {% if paper.title_hash %}
-            <span>Title Hash ({{ paper.hash_type | escape }})</span>
-            <code>{{ paper.title_hash | escape }}</code>
-          {% endif %}
-          {% if paper.abstract_hash %}
-            <span>Abstract Hash ({{ paper.hash_type | escape }})</span>
-            <code>{{ paper.abstract_hash | escape }}</code>
-          {% endif %}
-          <span>File Hash ({{ paper.hash_type | escape }})</span>
-          <code>{{ paper.file_hash | escape }}</code>
-        </div>
+        {% include paper-hash.html hashes=paper hash_type=paper.hash_type %}
       {% endif %}
+      {% for group in paper.hash_groups %}
+        {% include paper-hash.html hashes=group hash_type=paper.hash_type number=forloop.index %}
+      {% endfor %}
     </li>
   {% endfor %}
 </ol>

@@ -237,6 +237,10 @@
   margin-top: 0;
   padding-top: 0;
   border-top: 0;
+}
+
+.publication-list .paper-hash:first-child,
+.publication-list .paper-hash + .paper-hash {
   row-gap: 0.65rem;
 }
 
