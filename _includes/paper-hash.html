@@ -3,13 +3,11 @@
   {% for kind in hash_kinds %}
     {% assign key = kind | append: "_hash" %}
     {% if include.hashes[key] %}
-      {% capture label %}{{ kind | capitalize }} Hash ({{ include.hash_type | escape }}){% endcapture %}
       <span>
+        {{ kind | capitalize }} Hash ({{ include.hash_type | escape }})
         {% if include.hashes.opentimestamps %}
           {% assign receipt = '/files/opentimestamps/' | append: include.hashes.opentimestamps | append: '/' | append: kind | append: '-hash.txt.ots' %}
-          <a href="{{ receipt | relative_url | escape }}" title="OpenTimestamps receipt for the {{ kind }} hash (.ots)">{{ label }}</a>
-        {% else %}
-          {{ label }}
+          <a href="{{ receipt | relative_url | escape }}" title="OpenTimestamps receipt for the {{ kind }} hash (.ots)" aria-label="OpenTimestamps receipt for the {{ kind }} hash">(OTS)</a>
         {% endif %}
       </span>
       <code>{{ include.hashes[key] | escape }}</code>
