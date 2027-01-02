@@ -3,6 +3,7 @@ layout: single
 title: "AI-Assisted Manuscripts"
 permalink: /ai-assisted-manuscripts/
 author_profile: true
+hash_type: SHA-512
 ---
 
 <p>These are work-in-progress preliminary drafts, and in their current form I will not submit them to any venue. The results were obtained with ChatGPT 6.3 Astra. ChatGPT and Claude were also used for drafting the text.</p>
@@ -18,6 +19,8 @@ author_profile: true
 <p>My plan is to not post these until they are ready; unless someone posts a similar result, in which case I will also post my manuscript on Hexagon.</p>
 
 <p>Please feel free to email me if you have any comments or questions, or if your work was not properly cited.</p>
+
+<p>All hashes below use {{ page.hash_type | escape }}.</p>
 
 <h2 class="publication-heading" id="already-posted">Already Posted</h2>
 {% assign assisted = site.data.papers | where: "section", "ai-assisted" %}

@@ -4,10 +4,10 @@
     {% assign key = kind | append: "_hash" %}
     {% if include.hashes[key] %}
       <span>
-        {{ kind | capitalize }} Hash ({{ include.hash_type | escape }})
+        {{ kind | capitalize }} Hash{% if include.hash_type and include.hash_type != page.hash_type %} ({{ include.hash_type | escape }}){% endif %}
         {% if include.hashes.opentimestamps %}
           {% assign receipt = '/files/opentimestamps/' | append: include.hashes.opentimestamps | append: '/' | append: kind | append: '-hash.txt.ots' %}
-          <a href="{{ receipt | relative_url | escape }}" title="OpenTimestamps receipt for the {{ kind }} hash (.ots)" aria-label="OpenTimestamps receipt for the {{ kind }} hash">(OTS)</a>
+          <a href="{{ receipt | relative_url | escape }}" title="OpenTimestamp receipt for the {{ kind }} hash" aria-label="OpenTimestamp receipt for the {{ kind }} hash">(OpenTimestamp)</a>
         {% endif %}
       </span>
       <code>{{ include.hashes[key] | escape }}</code>
