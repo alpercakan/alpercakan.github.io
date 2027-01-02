@@ -76,54 +76,43 @@
    Author profile and links
    ========================================================================== */
 
-.author__avatar {
-  display: table-cell;
-  vertical-align: top;
-  width: 36px;
-  // set width only, for non-square avatars
-  // height: 36px;
+.author-profile {
+  max-width: 175px;
+  margin: 0 auto;
+  text-align: center;
 
   @include breakpoint($large) {
-    display: block;
-    width: auto;
-    height: auto;
-  }
-
-  img {
-    max-width: 175px;
-    border-radius: 50%;
-
-    @include breakpoint($large) {
-      padding: 5px;
-      border: 1px solid $border-color;
-    }
+    margin: 0;
   }
 }
 
+.author__avatar img {
+  display: block;
+  max-width: 72px;
+  margin: 0 auto;
+  border-radius: 50%;
+
+  @include breakpoint($large) {
+    max-width: 100%;
+    padding: 5px;
+    border: 1px solid $border-color;
+  }
+}
+
+.author__name {
+  display: block;
+  margin-top: 0.5rem;
+}
+
 .author__scholar {
-  display: table-cell;
-  vertical-align: middle;
-  padding-left: 0.9rem;
+  display: block;
+  margin-top: 0.6rem;
+  border-top: 1px solid $border-color;
+  padding-top: 0.6rem;
   font-size: 0.85rem;
   color: inherit;
   text-decoration: none;
 
   i { margin-right: 0.25em; }
   &:hover, &:focus-visible { text-decoration: underline; }
-
-  @include breakpoint($large) {
-    display: block;
-    max-width: 175px;
-    margin-top: 0.65rem;
-    border-top: 1px solid $border-color;
-    padding: 0.6rem 0;
-    text-align: center;
-  }
-}
-
-@media (max-width: $large - 1px) {
-  .sidebar {
-    padding-bottom: 0.8rem;
-    border-bottom: 1px solid $border-color;
-  }
 }
