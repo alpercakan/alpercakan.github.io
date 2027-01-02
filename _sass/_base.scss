@@ -122,6 +122,15 @@ a {
   }
 }
 
+.contact-email {
+  color: $link-color;
+  text-decoration: underline;
+  cursor: text;
+  user-select: all;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
 /* code */
 
 tt, code, kbd, samp, pre {
