@@ -59,7 +59,7 @@
     body { color: $text; background: $base; }
     h1, h2, h3, h4, h5, h6, strong { color: $bright; }
     .rank-note, .page__meta { color: $muted; }
-    hr, .page__content h2, .author__avatar img { border-color: $line; }
+    hr, .page__content h2, .sidebar, .author__avatar img, .author__scholar { border-color: $line; }
     .page__content a, .contact-email { color: $link; }
     .page__content a:hover { color: #beedff; }
     :focus-visible { outline-color: $link; }
@@ -81,23 +81,13 @@
     }
 
     .greedy-nav .hidden-links li, .toc__menu a { border-color: $line; }
-    .greedy-nav .hidden-links, .author__urls {
+    .greedy-nav .hidden-links {
       &:before { border-color: $line transparent; }
       &:after { border-color: $panel transparent; }
     }
 
-    .author__urls-wrapper .btn {
-      background: $panel;
-      border-color: $line !important;
-      color: $text !important;
-    }
-
-    @media (max-width: $large - 1px) {
-      .author__urls { background: $panel; border-color: $line; }
-    }
-
     #theme-toggle:hover, .greedy-nav .hidden-links a:hover,
-    .author__urls-wrapper .btn:hover, .toc__menu a:hover {
+    .toc__menu a:hover {
       color: $bright;
       background: $raised;
     }

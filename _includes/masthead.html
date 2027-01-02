@@ -2,7 +2,13 @@
 
 <div class="masthead">
   <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
+    <div class="masthead__menu{% if page.homepage %} masthead__menu--home{% endif %}">
+      {% if page.lang == 'tr' %}
+      <nav class="greedy-nav tr-nav" aria-label="Ana menü">
+        <a href="{{ '/tr/' | relative_url }}">{{ site.title }}</a>
+        <a href="{{ '/tr/' | relative_url }}" aria-current="page">Anasayfa</a>
+      </nav>
+      {% else %}
       <nav id="site-nav" class="greedy-nav">
         <button type="button" aria-label="Toggle navigation"><div class="navicon"></div></button>
         <ul class="visible-links">
@@ -18,7 +24,15 @@
         </ul>
         <ul class="hidden-links hidden"></ul>
       </nav>
-      <button id="theme-toggle" type="button" aria-label="Switch to light mode">
+      {% endif %}
+      {% if page.homepage %}
+        {% if page.lang == 'tr' %}
+          <a class="language-switch" href="{{ '/' | relative_url }}" lang="en" hreflang="en"><i class="fas fa-globe" aria-hidden="true"></i> English</a>
+        {% else %}
+          <a class="language-switch" href="{{ '/tr/' | relative_url }}" lang="tr" hreflang="tr"><i class="fas fa-globe" aria-hidden="true"></i> Türkçe</a>
+        {% endif %}
+      {% endif %}
+      <button id="theme-toggle" type="button" aria-label="{% if page.lang == 'tr' %}Açık temaya geç{% else %}Switch to light mode{% endif %}">
         <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <g class="sun">
             <circle cx="12" cy="12" r="4"/>
