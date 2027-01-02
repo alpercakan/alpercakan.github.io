@@ -59,9 +59,9 @@
     body { color: $text; background: $base; }
     h1, h2, h3, h4, h5, h6, strong { color: $bright; }
     .rank-note, .page__meta { color: $muted; }
-    hr, .page__content h2, .sidebar, .author__avatar img, .author__scholar { border-color: $line; }
-    .page__content a, .contact-email { color: $link; }
-    .page__content a:hover { color: #beedff; }
+    hr, .page__content h2, .sidebar, .author__avatar img, .author__contacts { border-color: $line; }
+    .page__content a, .author__contacts a, .contact-email { color: $link; }
+    .page__content a:hover, .author__contacts a:hover { color: #beedff; }
     :focus-visible { outline-color: $link; }
     ::selection { color: $bright; background: #275477; }
 

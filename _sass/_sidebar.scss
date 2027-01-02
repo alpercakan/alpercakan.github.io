@@ -14,6 +14,7 @@
   margin-bottom: 1em;
 
   @media screen and (min-width: $sidebar-screen-min-width) {
+    min-width: 9.5rem;
     height: 100vh;
     overflow-y: auto;               // Add scrollbar if the sidebar is too long
     position: fixed;
@@ -77,12 +78,17 @@
    ========================================================================== */
 
 .author-profile {
-  max-width: 175px;
+  max-width: 12rem;
   margin: 0 auto;
   text-align: center;
 
   @include breakpoint($large) {
+    width: 9.5rem;
     margin: 0;
+  }
+
+  @include breakpoint($x-large) {
+    width: 10.8rem;
   }
 }
 
@@ -93,7 +99,7 @@
   border-radius: 50%;
 
   @include breakpoint($large) {
-    max-width: 100%;
+    max-width: 175px;
     padding: 5px;
     border: 1px solid $border-color;
   }
@@ -104,15 +110,28 @@
   margin-top: 0.5rem;
 }
 
-.author__scholar {
-  display: block;
-  margin-top: 0.6rem;
+.author__contacts {
+  margin: 0.6rem auto 0;
   border-top: 1px solid $border-color;
-  padding-top: 0.6rem;
-  font-size: 0.85rem;
-  color: inherit;
-  text-decoration: none;
+  padding: 0.6rem 0 0 1.35em;
+  text-align: left;
+  font-size: 0.9rem;
 
-  i { margin-right: 0.25em; }
-  &:hover, &:focus-visible { text-decoration: underline; }
+  @include breakpoint($large) { font-size: 0.72rem; }
+  @include breakpoint($x-large) { font-size: 0.8rem; }
+
+  li {
+    font-size: inherit;
+    margin: 0;
+    &::marker { color: $gray; }
+  }
+
+  li + li { margin-top: 0.35em; }
+
+  a, .contact-email {
+    color: #206d87;
+    text-decoration: underline;
+    text-underline-offset: 0.16em;
+    transition-property: color;
+  }
 }

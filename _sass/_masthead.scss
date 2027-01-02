@@ -32,6 +32,8 @@
 
     a {
       text-decoration: none;
+      // The navigation measures link widths immediately on resize.
+      transition-property: color, background-color;
     }
   }
 }
