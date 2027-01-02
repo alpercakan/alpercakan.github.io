@@ -8,11 +8,17 @@ main:
   - title: "Home"
     url: /
 
+  - title: "Professional Bio"
+    url: /bio/
+
   - title: "Publications"
     url: /publications/
 
   - title: "AI-Assisted Manuscripts"
     url: /ai-assisted-manuscripts/
+
+  - title: "Teaching"
+    url: /teaching/
 
   - title: "Service"
     url: /service/

@@ -1,0 +1,132 @@
+.rank-note {
+  font-size: 0.85em;
+  color: #68717b;
+}
+
+.masthead__menu {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+
+  .greedy-nav {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
+#theme-toggle {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #505f6e;
+  cursor: pointer;
+
+  &:hover { background: #edf1f4; }
+}
+
+.no-js #theme-toggle,
+[data-theme="dark"] .moon,
+[data-theme="light"] .sun {
+  display: none;
+}
+
+.masthead button:focus-visible {
+  outline: 2px solid #429cc9;
+  outline-offset: 2px;
+}
+
+// Keep the existing light palette for printing.
+@media screen {
+  html[data-theme="dark"] {
+    $base: #12171d;
+    $panel: #19212b;
+    $raised: #253241;
+    $line: #34414e;
+    $text: #d6dde5;
+    $bright: #f3f6fa;
+    $muted: #a3adb8;
+    $link: #82d1ee;
+    $paper: #82deba;
+
+    color-scheme: dark;
+    background: $base;
+    body { color: $text; background: $base; }
+    h1, h2, h3, h4, h5, h6, strong { color: $bright; }
+    .rank-note, .page__meta { color: $muted; }
+    hr, .page__content h2, .author__avatar img { border-color: $line; }
+    .page__content a, .contact-email { color: $link; }
+    .page__content a:hover { color: #beedff; }
+    :focus-visible { outline-color: $link; }
+    ::selection { color: $bright; background: #275477; }
+
+    .masthead, .greedy-nav {
+      background: $base;
+      border-color: $line;
+    }
+
+    .greedy-nav a, #theme-toggle { color: #c2cedb; }
+    .greedy-nav a:hover, .greedy-nav .masthead__menu-item--lg a { color: $bright; }
+    .greedy-nav .visible-links a:before { background: $link; }
+    .greedy-nav button, .toc .nav__title { background: $raised; }
+    .greedy-nav button { border-radius: $border-radius; }
+    .greedy-nav .hidden-links, .toc, .page__footer {
+      background: $panel;
+      border-color: $line;
+    }
+
+    .greedy-nav .hidden-links li, .toc__menu a { border-color: $line; }
+    .greedy-nav .hidden-links, .author__urls {
+      &:before { border-color: $line transparent; }
+      &:after { border-color: $panel transparent; }
+    }
+
+    .author__urls-wrapper .btn {
+      background: $panel;
+      border-color: $line !important;
+      color: $text !important;
+    }
+
+    @media (max-width: $large - 1px) {
+      .author__urls { background: $panel; border-color: $line; }
+    }
+
+    #theme-toggle:hover, .greedy-nav .hidden-links a:hover,
+    .author__urls-wrapper .btn:hover, .toc__menu a:hover {
+      color: $bright;
+      background: $raised;
+    }
+
+    .page__footer { color: $muted; }
+
+    .paper-news, .publication-list > li {
+      background: $panel;
+      color: $text;
+      border-color: $line;
+    }
+
+    .publication-list {
+      color: $muted;
+
+      > li:target { border-color: $paper; }
+      > li > p + p, .paper-hash { border-color: $line; }
+      a { color: inherit; text-decoration-color: #8294a6; }
+      a:hover, a:focus-visible { color: $link; text-decoration-color: currentColor; }
+      .venue { background: #432833; color: #ffb5bc; }
+      .talk { background: #352d4d; color: #d6bfff; }
+    }
+
+    .publication-list a.paper, .paper-news li a {
+      color: $paper;
+      text-decoration-color: #509f84;
+      &:hover, &:focus-visible { color: #bfffe4; text-decoration-color: currentColor; }
+    }
+
+    code, pre { color: $text; border-color: $line; background: $panel; }
+  }
+}
