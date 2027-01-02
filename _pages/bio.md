@@ -18,15 +18,15 @@ author_profile: true
 
 ## Experience
 
-- **NTT Research**<br>
+- **NTT Research** · Sunnyvale, CA<br>
   Research Intern, May–August 2025
-- **Max Planck Institute for Security and Privacy**<br>
+- **Max Planck Institute for Security and Privacy** · Bochum, Germany<br>
   Research Intern, June–August 2022
-- **EPFL**<br>
+- **EPFL** · Remote due to COVID-19<br>
   Research Intern, Summer 2020
-- **Facebook (Meta)**<br>
+- **Facebook (Meta)** · London, UK<br>
   Software Engineering Intern, June–August 2019
 - **Centre for Quantum Technologies, National University of Singapore**<br>
   Research Intern, July–September 2018
-- **Pisano**<br>
+- **Pisano** · Istanbul, Turkiye<br>
   Part-time Software Engineer, November 2017–June 2018 and October 2018–April 2019
