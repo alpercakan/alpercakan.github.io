@@ -15,7 +15,14 @@
   </div>
   <strong class="author__name" itemprop="name">{{ author.name | escape }}</strong>
 
-  {% if author.googlescholar %}
-    <a class="author__scholar" href="{{ author.googlescholar | escape }}" itemprop="sameAs" lang="en"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a>
+  {% if author.email or author.googlescholar %}
+    <ul class="author__contacts">
+      {% if author.email %}
+        <li><span class="contact-email" itemprop="email">{{ author.email | escape }}</span></li>
+      {% endif %}
+      {% if author.googlescholar %}
+        <li><a href="{{ author.googlescholar | escape }}" itemprop="sameAs" lang="en">Google Scholar</a></li>
+      {% endif %}
+    </ul>
   {% endif %}
 </div>
