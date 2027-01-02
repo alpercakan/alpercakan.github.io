@@ -4,15 +4,16 @@
   {% assign author = site.data.authors[page.author] %}{% else %}{% assign author = site.author %}
 {% endif %}
 
-<div itemscope itemtype="http://schema.org/Person">
+<div class="author-profile" itemscope itemtype="http://schema.org/Person">
 
   <div class="author__avatar">
     {% if author.avatar contains "://" %}
-    	<img src="{{ author.avatar }}" alt="{{ author.name }}">
+      <img src="{{ author.avatar }}" alt="">
     {% else %}
-    	<img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ author.name }}">
+      <img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" alt="">
     {% endif %}
   </div>
+  <strong class="author__name" itemprop="name">{{ author.name | escape }}</strong>
 
   {% if author.googlescholar %}
     <a class="author__scholar" href="{{ author.googlescholar | escape }}" itemprop="sameAs" lang="en"><i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar</a>
